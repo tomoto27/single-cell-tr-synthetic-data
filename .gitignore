@@ -1,0 +1,10 @@
+data/
+*.rar
+*.zip
+*.gz
+*.tsv
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+*.png
+*.pdf
