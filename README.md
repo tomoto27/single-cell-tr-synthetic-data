@@ -35,7 +35,7 @@ The evaluation compares real and synthetic data using expression distributions, 
 ├── model1.py                     # Fixed-parameter TR baseline
 ├── model2.py                     # Adaptive five-parameter TR model without Gaussian extrinsic noise
 ├── model3.py                     # Adaptive TR model with gene-centric Gaussian extrinsic noise
-├── Report - Liu Xinyu.pdf        # Project report describing motivation, methods, results, and discussion
+├── all_gene_parameter_table.csv
 └── README.md                     # Project documentation
 ```
 
